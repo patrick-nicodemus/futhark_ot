@@ -1,0 +1,5 @@
+(library
+ (name futhark)
+ (flags :standard -warn-error -69-34)
+ (libraries ppx_deriving base npy domainslib futharkcore)
+ )

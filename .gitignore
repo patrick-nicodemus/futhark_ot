@@ -1,0 +1,11 @@
+#*#
+
+src/futharkcore/lib
+src/futharkcore/cuda
+src/futharkcore/opencl
+src/futharkcore/single_core
+src/futharkcore/multicore
+
+*.c
+*.h
+*.json
